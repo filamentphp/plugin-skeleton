@@ -175,7 +175,7 @@ if (! $usePhpStan) {
 }
 
 if (! $usePint) {
-    safeUnlink(__DIR__ . '/.github/workflows/fix-php-code-style-issues.yml');
+    safeUnlink(__DIR__ . '/.github/workflows/fix-code-style.yml');
     safeUnlink(__DIR__ . '/pint.json');
 
     removeComposerDeps([
